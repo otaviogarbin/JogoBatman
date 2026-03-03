@@ -18,7 +18,7 @@ p {
     margin: 0 auto;
     position: relative;
     overflow: hidden;
-    background: url("/img/gotham.png") no-repeat center center / cover; /* Imagem de Gotham City */
+    background: url("./img/gotham.png") no-repeat center center / cover; /* Imagem de Gotham City */
     background-color: white; /* Cor de fundo caso a imagem não carregue */
 }
 
